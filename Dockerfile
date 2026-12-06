@@ -1,6 +1,6 @@
 # Kryssbygget for amd64 og arm64 uten emulering: Go bygger for TARGETARCH
 # på byggerens egen arkitektur.
-FROM --platform=$BUILDPLATFORM golang:1.26-alpine AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS build
 ARG TARGETOS TARGETARCH
 WORKDIR /src
 COPY go.mod go.sum ./
